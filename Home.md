@@ -12,7 +12,7 @@ We're not great at naming things in our field, so to effectively discuss testing
 
 #### Broad-integration testing
 
-### Contract testing
+#### Contract testing
 
 ### System testing
 
