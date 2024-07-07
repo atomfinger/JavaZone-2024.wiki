@@ -4,15 +4,17 @@
 
 These are tools that I think every tester should have in their toolbelt. 
 
-### MockServer
-
-#### What about WireMock
-
 ### TestContainers
 
 #### But what if I can't use TestContainers?
 
 ##### But what if I can't use Docker?
+
+### MockServer
+
+#### What about WireMock
+
+### ApprovalTests
 
 ## Helpful tools
 
